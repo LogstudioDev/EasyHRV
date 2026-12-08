@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>联系 — EasyHRV</title>
+  <meta name="description" content="联系 EasyHRV / LogStudio：产品支持、反馈与合作。" />
+  <meta name="theme-color" content="#12122A" />
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到正文</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="assets/images/app-icon.png" alt="" width="36" height="36" />
+      <span class="brand__name">EasyHRV</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary" data-i18n-aria="navLabel">
+      <a href="index.html#who" data-i18n="navWho">适合谁</a>
+      <a href="index.html#how" data-i18n="navHow">怎么用</a>
+      <a href="index.html#screenshots" data-i18n="navShots">截图</a>
+      <a href="index.html#features" data-i18n="navFeatures">功能</a>
+      <a href="index.html#faq" data-i18n="navFaq">问答</a>
+      <a href="index.html#privacy-first" data-i18n="navPrivacy">隐私</a>
+      <a href="contact.html" aria-current="page" data-i18n="navContact">联系</a>
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langLabel">
+        <button type="button" class="lang-switch__btn" data-set-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" class="lang-switch__btn" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="contact-main">
+    <div class="contact-hero" data-reveal>
+      <p class="contact-kicker" data-i18n="contactPageKicker">联系</p>
+      <h1 data-i18n="contactPageTitle">需要时可以找到我们。</h1>
+      <p class="lede" data-i18n="contactPageLede">
+        关于 EasyHRV、隐私或合作——发邮件即可，我们会尽快回复。
+      </p>
+    </div>
+
+    <div class="contact-panel" data-reveal data-reveal-delay="80">
+      <div class="contact-block">
+        <h2 data-i18n="contactSupportTitle">支持与产品</h2>
+        <p data-i18n="contactSupportBody">适合应用问题、漏洞反馈与功能建议。</p>
+        <a class="btn btn--primary" href="mailto:logstudio.dev@outlook.com?subject=EasyHRV%20Support" data-i18n="contactSupportBtn">发邮件给 logstudio.dev@outlook.com</a>
+      </div>
+      <div class="contact-block">
+        <h2 data-i18n="contactPublisherTitle">发布者</h2>
+        <p data-i18n-multiline="contactPublisherBody">
+          LogStudio<br />
+          EasyHRV 仅供健康参考，不是医疗机构。
+        </p>
+      </div>
+      <div class="contact-block">
+        <h2 data-i18n="contactBeforeTitle">写信前</h2>
+        <ul class="contact-list">
+          <li data-i18n="contactBefore1">反馈问题时请尽量附上设备型号与系统版本（iPhone / watchOS）。</li>
+          <li data-i18n="contactBefore2">请勿在未获要求时发送完整健康导出或其他敏感档案。</li>
+          <li>
+            <span data-i18n="contactBefore3Prefix">数据处理方式见</span>
+            <a href="privacy.html" data-i18n="contactBefore3Link">隐私政策</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__brand">
+      <img src="assets/images/app-icon.png" alt="" width="28" height="28" />
+      <span>EasyHRV</span>
+    </div>
+    <div class="footer__links">
+      <a href="index.html" data-i18n="footerHome">首页</a>
+      <a href="privacy.html" data-i18n="footerPrivacy">隐私政策</a>
+      <a href="terms.html" data-i18n="footerTerms">用户协议</a>
+      <a href="contact.html" data-i18n="footerContact">联系</a>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> LogStudio</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

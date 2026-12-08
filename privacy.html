@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 — EasyHRV</title>
+  <meta name="description" content="EasyHRV 隐私政策：本地读取 HealthKit HRV 与睡眠数据，无账号、不上传。" />
+  <meta name="theme-color" content="#12122A" />
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="legal-page">
+  <header class="legal-header">
+    <a class="legal-brand" href="index.html">
+      <img src="assets/images/app-icon.png" alt="" width="32" height="32" />
+      <span>EasyHRV</span>
+    </a>
+    <div class="legal-header__actions">
+      <a href="terms.html" data-i18n="legalTermsLink">用户协议</a>
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langLabel">
+        <button type="button" class="lang-switch__btn" data-set-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" class="lang-switch__btn" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <a class="legal-back" href="index.html" data-i18n="legalBack">← 返回首页</a>
+
+    <div data-lang-panel="zh">
+      <h1>隐私政策</h1>
+      <p class="legal-meta">
+        生效日期：2026 年 12 月 8 日<br />
+        最后更新：2026 年 12 月 8 日<br />
+        应用：EasyHRV（含 iPhone App、小组件、Apple Watch 壳应用与表盘复杂功能）<br />
+        发布者：LogStudio（下称「我们」）<br />
+        Bundle ID 族：dev.logstudio.easyhrv
+      </p>
+
+      <p>
+        EasyHRV 是一款<strong>本地优先</strong>的个人 HRV（心率变异性）查看工具。
+        本政策说明应用与本营销网站如何处理信息。当前产品<strong>不要求</strong> EasyHRV 账号，
+        <strong>不</strong>把你的健康数据上传到我们运营的业务服务器。
+      </p>
+
+      <h2>1. 适用范围</h2>
+      <p>
+        本政策适用于我们发布的 EasyHRV iPhone 应用、主屏幕小组件、配对的 Apple Watch 应用与 WidgetKit 表盘复杂功能，以及本静态官网。
+        不适用于你通过链接打开的第三方网站或服务（例如 Apple App Store）。
+      </p>
+
+      <h2>2. 摘要</h2>
+      <ul>
+        <li>无需注册或登录 EasyHRV 账号。</li>
+        <li>在你授权后，于本机通过 Apple HealthKit <strong>只读</strong>读取心率变异性（SDNN）与睡眠分析（SleepAnalysis）等必要类型，用于展示「今日恢复」、历史与基线。</li>
+        <li>计算结果与偏好保存在你的设备上；表盘复杂功能与小组件使用同一套本机数据，同样不上传给我们。</li>
+        <li>无广告 SDK；当前应用不含我们运营的分析 / 崩溃上报后端。</li>
+        <li>我们不出售你的个人信息或健康数据。</li>
+      </ul>
+
+      <h2>3. 应用处理的信息</h2>
+      <h3>3.1 健康数据（经你授权）</h3>
+      <p>在你于系统弹窗或「设置 → 健康」中授权后，EasyHRV 可能读取：</p>
+      <ul>
+        <li><strong>心率变异性（HRV / SDNN）</strong> — 用于今日指标、历史与个人基线；</li>
+        <li><strong>睡眠分析（SleepAnalysis）</strong> — 用于优先计算睡眠「睡着」阶段相关的 SDNN 均值。</li>
+      </ul>
+      <p>
+        我们仅申请功能所需的<strong>读取</strong>权限，不会向 HealthKit <strong>写入</strong>健康数据。
+        你可以随时在 iPhone「设置 → 健康 → 数据访问与设备」中撤销授权；撤销后相关功能将不可用。
+      </p>
+
+      <h3>3.2 保存在本机的信息</h3>
+      <p>为提供功能，应用可能在本机保存例如：界面偏好、基线学习状态、最近一次计算结果缓存等。这些信息不离开你的设备（除 Apple 系统备份等由你控制的系统行为外）。卸载应用后，本地应用数据按 Apple 常规卸载逻辑清除。</p>
+
+      <h3>3.3 我们不会收集的内容</h3>
+      <p>当前版本不要求姓名、邮箱登录、精确位置用于业务分析，也不上传 HRV / 睡眠原始样本或「今日恢复」结果到我们的服务器。</p>
+
+      <h3>3.4 自动收集</h3>
+      <p>
+        EasyHRV 应用本身不运营用于收集笔记式遥测的业务分析后端。
+        Apple 可能根据你的设备设置收集 App Store / 操作系统诊断信息，适用 Apple 的政策。
+        本网站若托管于 GitHub Pages 等静态托管，托管方服务器日志可能包含 IP、浏览器类型与请求时间等常规网络日志；我们未在页面中嵌入第三方广告或分析 SDK。
+      </p>
+
+      <h2>4. 设备权限</h2>
+      <ul>
+        <li><strong>健康（HealthKit）</strong> — 读取 HRV 与睡眠等，用于计算与展示。</li>
+      </ul>
+      <p>小组件与 Watch 复杂功能依赖你已授予的健康权限及本机计算结果。</p>
+
+      <h2>5. 信息如何使用</h2>
+      <p>本机健康相关信息仅用于向你提供 EasyHRV 功能，例如：</p>
+      <ul>
+        <li>计算并展示今日恢复状态与 HRV 数值；</li>
+        <li>建立并更新个人约 30 天中位数基线；</li>
+        <li>在 iPhone 小组件与 Apple Watch 表盘复杂功能中显示摘要。</li>
+      </ul>
+      <p>我们不将健康内容用于广告画像。</p>
+
+      <h2>6. 共享与出售</h2>
+      <p>我们不出售个人信息。我们不会把你的 HealthKit 数据提供给广告商。除法律要求或为保护权利所必需外，我们不会出于营销目的向第三方披露你的健康数据（当前产品设计下我们亦拿不到可远程汇聚的该类数据）。</p>
+
+      <h2>7. 儿童</h2>
+      <p>EasyHRV 不以儿童为对象。若你是家长或监护人并认为未成年人向我们提供了个人信息，请联系我们以便处理。</p>
+
+      <h2>8. 国际用户与语言</h2>
+      <p>应用界面可跟随系统语言（含简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、巴西葡萄牙语等）。本政策提供中文与英文版本；如有歧义，以产品实际行为为准，并与 App Store 隐私标签保持一致。</p>
+
+      <h2>9. 政策变更</h2>
+      <p>我们可能更新本政策。重大变更时，会更新本页「最后更新」日期，并视情况在应用或本网站提示。继续使用即表示你了解更新后的政策。</p>
+
+      <h2>10. 联系我们</h2>
+      <p>
+        邮箱：<a href="mailto:logstudio.dev@outlook.com">logstudio.dev@outlook.com</a><br />
+        发布者：LogStudio
+      </p>
+    </div>
+
+    <div data-lang-panel="en" hidden>
+      <h1>Privacy Policy</h1>
+      <p class="legal-meta">
+        Effective: December 8, 2026 · Last updated: December 8, 2026<br />
+        App: EasyHRV (iPhone app, Home Screen widgets, Apple Watch shell, and watch face complications)<br />
+        Publisher: LogStudio (“we”, “us”)<br />
+        Bundle family: dev.logstudio.easyhrv
+      </p>
+      <p>
+        EasyHRV is a <strong>local-first</strong> personal HRV viewer. It does <strong>not</strong> require an EasyHRV account and does <strong>not</strong> upload your health data to a LogStudio-operated business server.
+      </p>
+      <h2>1. Scope</h2>
+      <p>
+        This policy covers the EasyHRV iPhone app, Home Screen widgets, paired Apple Watch app and WidgetKit complications, and this static marketing site.
+        It does not cover third-party sites or services you open via links (for example the Apple App Store).
+      </p>
+      <h2>2. Summary</h2>
+      <ul>
+        <li>No EasyHRV sign-in.</li>
+        <li>With your permission, HealthKit is used <strong>read-only</strong> for Heart Rate Variability (SDNN) and Sleep Analysis to show today’s recovery, history, and a personal baseline.</li>
+        <li>Widgets and Watch complications use the same on-device results; they are not uploaded to us.</li>
+        <li>No ads; no LogStudio analytics backend in the current app.</li>
+        <li>We do not sell your personal information or health data.</li>
+      </ul>
+      <h2>3. Information we process</h2>
+      <h3>3.1 Health data (with your permission)</h3>
+      <p>After you authorize access, EasyHRV may read:</p>
+      <ul>
+        <li><strong>Heart Rate Variability (HRV / SDNN)</strong> — for today’s metrics, history, and personal baseline;</li>
+        <li><strong>Sleep Analysis</strong> — to prefer SDNN averages during Asleep segments overnight.</li>
+      </ul>
+      <p>We request <strong>read</strong> access only and do not write to HealthKit. You can revoke access in iOS Settings → Health.</p>
+      <h3>3.2 On-device storage</h3>
+      <p>Preferences and cached computed results may be stored locally. Uninstalling removes local app data subject to Apple’s ordinary behavior. System backups follow your Apple settings.</p>
+      <h3>3.3 What we do not collect</h3>
+      <p>The current version does not require name or email login for product use, and does not upload HRV / sleep samples or recovery results to our servers.</p>
+      <h3>3.4 Automatic collection</h3>
+      <p>
+        EasyHRV does not operate a product analytics backend for note-style telemetry.
+        Apple may collect App Store / OS diagnostics according to your device settings and Apple’s policies.
+        If this site is hosted on a static host (e.g. GitHub Pages), the host may keep ordinary server logs (IP, user agent, time). We do not embed third-party ad or analytics SDKs on these pages.
+      </p>
+      <h2>4. Device permissions</h2>
+      <ul>
+        <li><strong>Health (HealthKit)</strong> — read HRV and sleep for computation and display.</li>
+      </ul>
+      <h2>5. How information is used</h2>
+      <p>On-device health-related information is used only to provide EasyHRV features, such as recovery status, personal baseline, and summaries on widgets and complications. We do not use health content for advertising profiles.</p>
+      <h2>6. Sharing and sale</h2>
+      <p>We do not sell personal information. We do not provide your HealthKit data to advertisers. Except as required by law or to protect rights, we do not disclose your health data for marketing (and under the current design we do not receive remotely aggregated health data of that kind).</p>
+      <h2>7. Children</h2>
+      <p>EasyHRV is not directed at children. If you are a parent or guardian and believe a minor provided personal information to us, contact us so we can address it.</p>
+      <h2>8. Changes</h2>
+      <p>We may update this policy. Material changes will update the “Last updated” date on this page and may be noted in the app or on this site.</p>
+      <h2>9. Contact</h2>
+      <p>Email: <a href="mailto:logstudio.dev@outlook.com">logstudio.dev@outlook.com</a><br />Publisher: LogStudio</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__links">
+      <a href="index.html" data-i18n="footerHome">首页</a>
+      <a href="terms.html" data-i18n="footerTerms">用户协议</a>
+      <a href="contact.html" data-i18n="footerContact">联系</a>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> LogStudio</p>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
