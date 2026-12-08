@@ -38,16 +38,13 @@ python3 -m http.server 8080
 
 Download buttons are placeholders (`#download` / “即将登陆 App Store”). Replace with the real `https://apps.apple.com/app/id…` link when the app is live. Do not invent an App Store ID.
 
-Privacy policy URL for App Store Connect (after Pages deploy), for example:
+Deployed to GitHub Pages from [`LogstudioDev/EasyHRV`](https://github.com/LogstudioDev/EasyHRV) (website files at repo root):
 
-`https://logstudiodev.github.io/EasyHRVWebsite/privacy.html`
+`https://logstudiodev.github.io/EasyHRV/`
 
-## Suggested GitHub Pages layout (not deployed by this folder alone)
+Privacy policy URL for App Store Connect:
 
-1. Create a public repo such as `EasyHRVWebsite` under `logstudiodev`.
-2. Push the contents of this `website/` folder to the repo root (or `/docs`).
-3. Enable GitHub Pages → Deploy from branch `main` / root.
-4. Site URL pattern: `https://logstudiodev.github.io/EasyHRVWebsite/`
+`https://logstudiodev.github.io/EasyHRV/privacy.html`
 
 ## Publisher
 
