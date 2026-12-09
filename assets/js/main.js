@@ -277,6 +277,13 @@
       const panelLang = panel.getAttribute("data-lang-panel");
       panel.hidden = panelLang !== lang;
     });
+
+    document.querySelectorAll("img[data-src-zh][data-src-en]").forEach((img) => {
+      const nextSrc = lang === "en" ? img.getAttribute("data-src-en") : img.getAttribute("data-src-zh");
+      if (nextSrc && img.getAttribute("src") !== nextSrc) {
+        img.setAttribute("src", nextSrc);
+      }
+    });
   }
 
   document.querySelectorAll("[data-set-lang]").forEach((btn) => {

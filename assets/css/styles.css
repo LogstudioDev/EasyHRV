@@ -169,45 +169,60 @@ a:hover {
 
 .hero {
   position: relative;
-  min-height: min(72vh, 640px);
+  min-height: min(78vh, 680px);
   display: flex;
   align-items: center;
   padding:
-    clamp(2rem, 5vh, 3rem)
+    clamp(2.5rem, 6vh, 4rem)
     clamp(1.25rem, 4vw, 2.5rem)
-    clamp(2.5rem, 6vh, 3.5rem);
+    clamp(3rem, 7vh, 4.5rem);
   overflow: hidden;
+  background:
+    radial-gradient(ellipse 80% 70% at 75% 45%, rgba(92, 110, 248, 0.22), transparent 65%),
+    radial-gradient(ellipse 60% 60% at 15% 80%, rgba(139, 152, 255, 0.12), transparent 60%),
+    linear-gradient(180deg, #101028 0%, var(--ink) 100%);
+  border-bottom: 1px solid var(--line);
 }
 
-.hero__banner {
+.hero__bg {
   position: absolute;
   inset: 0;
   z-index: 0;
-}
-
-.hero__photo,
-.hero__heart-live {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
   pointer-events: none;
+  overflow: hidden;
 }
 
-.hero__photo {
-  object-fit: cover;
-  object-position: center;
+.hero__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.45;
 }
 
-.hero__heart-live {
-  overflow: visible;
+.hero__glow--1 {
+  width: 460px;
+  height: 460px;
+  right: 8%;
+  top: 10%;
+  background: radial-gradient(circle, rgba(92, 110, 248, 0.55), transparent 70%);
 }
 
-.hero__heart-cover {
-  fill: rgba(255, 255, 255, 0.94);
-  transform-origin: 640px 360px;
-  animation: heart-beat 1.85s ease-in-out infinite;
-  filter: drop-shadow(0 0 28px rgba(255, 255, 255, 0.55));
+.hero__glow--2 {
+  width: 340px;
+  height: 340px;
+  left: -4%;
+  bottom: -10%;
+  background: radial-gradient(circle, rgba(139, 152, 255, 0.35), transparent 70%);
+}
+
+.hero__ecg {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 280px;
+  transform: translateY(-50%);
+  opacity: 0.65;
 }
 
 .hero__ecg-track,
@@ -219,33 +234,24 @@ a:hover {
 }
 
 .hero__ecg-track {
-  stroke: #6e7de0;
-  stroke-width: 15;
-  opacity: 0.92;
+  stroke: url(#heroEcgMaskGrad);
+  stroke-width: 2.2;
+  opacity: 0.38;
 }
 
 .hero__ecg-flow {
-  stroke: #f4f6ff;
-  stroke-width: 8;
-  stroke-dasharray: 26 74;
-  animation: ecg-run 1.4s linear infinite;
+  stroke: #9aa6ff;
+  stroke-width: 3.2;
+  stroke-dasharray: 18 82;
+  animation: ecg-run 3.8s linear infinite;
 }
 
 .hero__ecg-spark {
   stroke: #ffffff;
-  stroke-width: 4.5;
-  stroke-dasharray: 6 94;
+  stroke-width: 2;
+  stroke-dasharray: 3.5 96.5;
   opacity: 0.95;
-  animation: ecg-run 1.4s linear infinite;
-  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.95));
-}
-
-@keyframes heart-beat {
-  0%, 100% { transform: scale(1); }
-  18% { transform: scale(1.025); }
-  32% { transform: scale(0.985); }
-  48% { transform: scale(1.03); }
-  64% { transform: scale(1); }
+  animation: ecg-run 3.8s linear infinite;
 }
 
 @keyframes ecg-run {
@@ -253,30 +259,83 @@ a:hover {
   to { stroke-dashoffset: -100; }
 }
 
-.hero__veil {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background:
-    linear-gradient(105deg, rgba(18, 18, 42, 0.88) 0%, rgba(18, 18, 42, 0.62) 42%, rgba(18, 18, 42, 0.28) 100%),
-    linear-gradient(to top, rgba(18, 18, 42, 0.55) 0%, transparent 50%);
-  pointer-events: none;
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
 }
 
 .hero__content {
+  max-width: 36rem;
+}
+
+.hero__showcase {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 440px;
+}
+
+.hero__device {
+  display: block;
+  height: auto;
+  user-select: none;
+}
+
+.hero__device--phone {
+  width: min(260px, 62vw);
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 28px 56px rgba(6, 6, 28, 0.65));
+  transform: translateX(-18px);
+}
+
+.hero__device--watch {
+  width: min(148px, 34vw);
   position: relative;
   z-index: 2;
-  max-width: 40rem;
+  margin-left: -64px;
+  margin-bottom: 12px;
+  filter: drop-shadow(0 24px 44px rgba(4, 4, 20, 0.78));
 }
 
 .brand-mark {
-  margin: 0 0 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.9rem;
+  padding: 0.32rem 0.78rem 0.32rem 0.6rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
   font-family: var(--font-body);
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--accent-soft);
+}
+
+.brand-mark__heart {
+  width: 0.95rem;
+  height: 0.95rem;
+  color: var(--accent-soft);
+  animation: mark-pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes mark-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  16% { transform: scale(1.18); opacity: 1; }
+  30% { transform: scale(0.96); opacity: 0.92; }
+  44% { transform: scale(1.12); opacity: 1; }
+  62% { transform: scale(1); opacity: 0.9; }
 }
 
 .hero h1 {
@@ -454,11 +513,29 @@ a:hover {
   border-color: color-mix(in srgb, var(--accent) 40%, transparent);
 }
 
+.who-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  color: var(--accent-soft);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.who-icon svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
 .who-card h3 {
   margin: 0 0 0.5rem;
-  font-family: var(--font-display);
-  font-size: 1.18rem;
-  font-weight: 550;
+  font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 800;
 }
 
 .who-card p {
@@ -559,11 +636,12 @@ a:hover {
   max-width: 240px;
   height: auto;
   margin: 0 auto;
-  border-radius: 22px;
-  border: 1px solid var(--line);
-  box-shadow: 0 16px 40px rgba(8, 8, 30, 0.45);
-  background: var(--ink-soft);
+  filter: drop-shadow(0 20px 44px rgba(6, 6, 26, 0.55));
   transition: transform 220ms ease;
+}
+
+.shot-card--watch img {
+  max-width: 196px;
 }
 
 .shot-card img:hover {
@@ -645,14 +723,31 @@ a:hover {
   text-align: left;
 }
 
-.privacy-band ul {
-  margin: 1rem 0 1.25rem;
-  padding-left: 1.2rem;
-  color: var(--fog-dim);
+.priv-list {
+  list-style: none;
+  margin: 1.25rem 0 1.4rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem 1.5rem;
+  color: var(--fog);
 }
 
-.privacy-band li + li {
-  margin-top: 0.35rem;
+.priv-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.98rem;
+}
+
+.priv-list__icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 auto;
+  color: var(--accent-soft);
+  padding: 0.16rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
 }
 
 .text-link {
@@ -966,7 +1061,7 @@ a:hover {
     transform: none;
   }
 
-  .hero__heart-cover,
+  .brand-mark__heart,
   .hero__ecg-flow,
   .hero__ecg-spark {
     animation: none;
@@ -975,19 +1070,58 @@ a:hover {
   .hero__ecg-flow,
   .hero__ecg-spark {
     stroke-dasharray: none;
-    opacity: 0.85;
+    opacity: 0.55;
   }
 }
 
 @media (max-width: 900px) {
   .hero {
-    min-height: min(68vh, 560px);
+    min-height: auto;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2.25rem;
+  }
+
+  .hero__content {
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .lede {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .cta-row {
+    justify-content: center;
+  }
+
+  .hero__showcase {
+    min-height: auto;
+  }
+
+  .hero__device--phone {
+    width: min(220px, 56vw);
+    transform: translateX(-10px);
+  }
+
+  .hero__device--watch {
+    width: min(124px, 32vw);
+    margin-left: -48px;
   }
 
   .who-grid,
   .steps-list,
   .feature-grid,
-  .feature-grid--3 {
+  .feature-grid--3,
+  .priv-list {
     grid-template-columns: 1fr;
   }
 
@@ -999,6 +1133,10 @@ a:hover {
   .shot-card img {
     max-width: 220px;
   }
+
+  .shot-card--watch img {
+    max-width: 180px;
+  }
 }
 
 @media (max-width: 640px) {
@@ -1006,11 +1144,7 @@ a:hover {
     display: none;
   }
 
-  .hero__ecg-track {
-    stroke-width: 12;
-  }
-
-  .hero__ecg-flow {
-    stroke-width: 6;
+  .hero__ecg {
+    opacity: 0.4;
   }
 }
