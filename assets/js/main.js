@@ -130,7 +130,7 @@
       shot3Cap: "Apple Watch",
       heroMark: "Your daily status report",
       heroTitle: 'How\'s your <span class="accent">body battery</span> today?',
-      heroLede: "Your personal traffic light for recovery.",
+      heroLede: "See your body battery at a glance — your daily traffic light.",
       ctaDownload: "Download",
       ctaHow: "See how it works",
       whoLabel: "Who it's for",
